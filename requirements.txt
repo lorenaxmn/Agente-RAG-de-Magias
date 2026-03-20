@@ -1,0 +1,16 @@
+fastapi[standard]
+uvicorn[standard]
+pydantic-settings
+pytest
+httpx
+streamlit
+requests
+python-dotenv
+langchain
+langchain-core
+langchain-aws
+langchain-postgres
+pgvector
+psycopg[binary]
+black
+flake8

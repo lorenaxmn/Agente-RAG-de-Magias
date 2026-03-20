@@ -1,0 +1,292 @@
+2026-03-05 10:23:05,895 | INFO | app | path=/openapi.json method=GET status=200 dur_ms=42.3
+2026-03-05 10:23:27,165 | INFO | app | query_received question='Qual feitiço uso para convocar um objeto?' session_id=sessao-teste-1
+2026-03-05 10:23:34,334 | INFO | app | query_answered session_id=sessao-teste-1 answer_len=766 sources=5
+2026-03-05 10:23:34,334 | INFO | app | path=/v1/query method=POST status=200 dur_ms=7179.6
+2026-03-05 10:47:05,693 | INFO | app | query_received question='Qual feitiço uso para convocar um objeto?' session_id=None
+2026-03-05 10:47:12,599 | INFO | app | query_answered session_id=None answer_len=670 sources=2
+2026-03-05 10:47:12,602 | INFO | app | path=/v1/query method=POST status=200 dur_ms=6915.0
+2026-03-05 10:47:20,929 | INFO | app | query_received question='Qual feitiço uso para convocar um objeto?' session_id=None
+2026-03-05 10:47:25,461 | INFO | app | query_answered session_id=None answer_len=673 sources=2
+2026-03-05 10:47:25,462 | INFO | app | path=/v1/query method=POST status=200 dur_ms=4534.5
+2026-03-05 10:50:26,704 | INFO | app | query_received question='Qual o nome do feitiço que invoca objetos com a mente ?' session_id=None
+2026-03-05 10:50:31,969 | INFO | app | query_answered session_id=None answer_len=346 sources=2
+2026-03-05 10:50:31,971 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5262.4
+2026-03-05 10:53:13,117 | INFO | app | query_received question='Qual feitiço causa problemas de memória ?' session_id=None
+2026-03-05 10:53:18,940 | INFO | app | query_answered session_id=None answer_len=527 sources=2
+2026-03-05 10:53:18,942 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5828.9
+2026-03-11 09:43:34,566 | INFO | app | path=/v1/health method=GET status=200 dur_ms=1.8
+2026-03-11 09:43:34,579 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=5.3
+2026-03-11 09:58:00,593 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=sessao-memoria-3turns
+2026-03-11 10:01:00,089 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=sessao-memoria-3turns
+2026-03-11 10:01:10,975 | INFO | app | query_answered session_id=sessao-memoria-3turns answer_len=786 sources=2
+2026-03-11 10:01:10,975 | INFO | app | path=/v1/query method=POST status=200 dur_ms=10891.0
+2026-03-11 10:01:10,987 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=sessao-memoria-3turns
+2026-03-11 10:01:13,532 | INFO | app | query_answered session_id=sessao-memoria-3turns answer_len=117 sources=2
+2026-03-11 10:01:13,532 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2547.0
+2026-03-11 10:01:13,543 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=sessao-memoria-3turns
+2026-03-11 10:01:19,164 | INFO | app | query_answered session_id=sessao-memoria-3turns answer_len=675 sources=2
+2026-03-11 10:01:19,165 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5623.0
+2026-03-11 10:28:31,556 | INFO | app | path=/v1/health method=GET status=200 dur_ms=22.9
+2026-03-11 10:28:31,630 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=35.0
+2026-03-11 10:31:48,808 | INFO | app | query_received question='Quem e voce?' session_id=sessao-check-refactor
+2026-03-11 10:31:56,750 | INFO | app | query_answered session_id=sessao-check-refactor answer_len=222 sources=0
+2026-03-11 10:31:56,750 | INFO | app | path=/v1/query method=POST status=200 dur_ms=7947.9
+2026-03-11 10:31:56,784 | INFO | app | query_received question='Qual seu nome?' session_id=sessao-check-refactor
+2026-03-11 10:31:59,257 | INFO | app | query_answered session_id=sessao-check-refactor answer_len=219 sources=0
+2026-03-11 10:31:59,257 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2475.3
+2026-03-11 10:31:59,269 | INFO | app | query_received question='E o que voce faz?' session_id=sessao-check-refactor
+2026-03-11 10:32:02,941 | INFO | app | query_answered session_id=sessao-check-refactor answer_len=354 sources=0
+2026-03-11 10:32:02,941 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3673.4
+2026-03-11 10:40:42,022 | INFO | app | path=/v1/health method=GET status=200 dur_ms=13.3
+2026-03-11 10:40:42,051 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=9.0
+2026-03-11 10:59:05,964 | INFO | app | path=/v1/health method=GET status=200 dur_ms=13.0
+2026-03-11 10:59:06,017 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=33.7
+2026-03-11 10:59:06,051 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=s1
+2026-03-11 10:59:06,051 | INFO | app | query_answered session_id=s1 answer_len=32 sources=0
+2026-03-11 10:59:06,051 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.4
+2026-03-11 10:59:06,067 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=s1
+2026-03-11 10:59:06,067 | INFO | app | query_answered session_id=s1 answer_len=21 sources=0
+2026-03-11 10:59:06,069 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.6
+2026-03-11 10:59:06,083 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=s1
+2026-03-11 10:59:06,083 | INFO | app | query_answered session_id=s1 answer_len=43 sources=0
+2026-03-11 10:59:06,085 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.2
+2026-03-11 10:59:06,777 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=automation-1
+2026-03-11 10:59:06,777 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 10:59:06,782 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=3.3
+2026-03-11 10:59:06,782 | INFO | app | query_answered session_id=automation-1 answer_len=90 sources=0
+2026-03-11 10:59:06,782 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5.5
+2026-03-11 10:59:06,799 | INFO | app | query_received question='/email help' session_id=automation-2
+2026-03-11 10:59:06,800 | INFO | app | query_answered session_id=automation-2 answer_len=114 sources=0
+2026-03-11 10:59:06,800 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.8
+2026-03-11 11:00:01,081 | INFO | app | path=/v1/health method=GET status=200 dur_ms=9.1
+2026-03-11 11:00:01,143 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=43.6
+2026-03-11 11:00:01,198 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=s1
+2026-03-11 11:00:01,198 | INFO | app | query_answered session_id=s1 answer_len=32 sources=0
+2026-03-11 11:00:01,198 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.1
+2026-03-11 11:00:01,209 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=s1
+2026-03-11 11:00:01,209 | INFO | app | query_answered session_id=s1 answer_len=21 sources=0
+2026-03-11 11:00:01,211 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.3
+2026-03-11 11:00:01,221 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=s1
+2026-03-11 11:00:01,221 | INFO | app | query_answered session_id=s1 answer_len=43 sources=0
+2026-03-11 11:00:01,223 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.2
+2026-03-11 11:00:01,268 | INFO | app | query_received question='Compare Accio e Alohomora.' session_id=s1
+2026-03-11 11:00:01,268 | INFO | app | query_answered session_id=s1 answer_len=54 sources=0
+2026-03-11 11:00:01,268 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.5
+2026-03-11 11:00:01,332 | INFO | app | query_received question='Quando voce deve dizer que nao sabe?' session_id=s1
+2026-03-11 11:00:01,332 | INFO | app | query_answered session_id=s1 answer_len=48 sources=0
+2026-03-11 11:00:01,332 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.6
+2026-03-11 11:00:01,354 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=automation-1
+2026-03-11 11:00:01,354 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 11:00:01,363 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=8.2
+2026-03-11 11:00:01,363 | INFO | app | query_answered session_id=automation-1 answer_len=90 sources=0
+2026-03-11 11:00:01,363 | INFO | app | path=/v1/query method=POST status=200 dur_ms=10.2
+2026-03-11 11:00:01,389 | INFO | app | query_received question='/email help' session_id=automation-2
+2026-03-11 11:00:01,391 | INFO | app | query_answered session_id=automation-2 answer_len=114 sources=0
+2026-03-11 11:00:01,392 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.7
+2026-03-11 11:06:59,977 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=evid-dia
+2026-03-11 11:07:12,027 | INFO | app | agent_execution_ok session_id=evid-dia dur_ms=12045.8
+2026-03-11 11:07:12,027 | INFO | app | query_answered session_id=evid-dia answer_len=743 sources=0
+2026-03-11 11:07:12,029 | INFO | app | path=/v1/query method=POST status=200 dur_ms=12059.5
+2026-03-11 11:07:12,064 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=evid-dia
+2026-03-11 11:07:14,106 | INFO | app | agent_execution_ok session_id=evid-dia dur_ms=2040.7
+2026-03-11 11:07:14,106 | INFO | app | query_answered session_id=evid-dia answer_len=97 sources=0
+2026-03-11 11:07:14,106 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2042.9
+2026-03-11 11:07:14,173 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=evid-dia
+2026-03-11 11:07:19,800 | INFO | app | agent_execution_ok session_id=evid-dia dur_ms=5626.4
+2026-03-11 11:07:19,800 | INFO | app | query_answered session_id=evid-dia answer_len=721 sources=0
+2026-03-11 11:07:19,801 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5628.5
+2026-03-11 11:07:19,805 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=evid-dia
+2026-03-11 11:07:19,805 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 11:07:19,808 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=1.3
+2026-03-11 11:07:19,809 | INFO | app | query_answered session_id=evid-dia answer_len=90 sources=0
+2026-03-11 11:07:19,809 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.2
+2026-03-11 11:07:19,817 | INFO | app | query_received question='/email help' session_id=evid-dia
+2026-03-11 11:07:19,817 | INFO | app | query_answered session_id=evid-dia answer_len=114 sources=0
+2026-03-11 11:07:19,817 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.4
+2026-03-11 11:12:07,054 | INFO | app | path=/v1/health method=GET status=200 dur_ms=20.3
+2026-03-11 11:12:07,131 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=21.3
+2026-03-11 11:12:07,227 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=s1
+2026-03-11 11:12:07,227 | INFO | app | query_answered session_id=s1 answer_len=32 sources=0
+2026-03-11 11:12:07,228 | INFO | app | path=/v1/query method=POST status=200 dur_ms=12.8
+2026-03-11 11:12:07,275 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=s1
+2026-03-11 11:12:07,275 | INFO | app | query_answered session_id=s1 answer_len=21 sources=0
+2026-03-11 11:12:07,275 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.6
+2026-03-11 11:12:07,294 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=s1
+2026-03-11 11:12:07,294 | INFO | app | query_answered session_id=s1 answer_len=43 sources=0
+2026-03-11 11:12:07,295 | INFO | app | path=/v1/query method=POST status=200 dur_ms=4.5
+2026-03-11 11:12:07,390 | INFO | app | query_received question='Compare Accio e Alohomora.' session_id=s1
+2026-03-11 11:12:07,391 | INFO | app | query_answered session_id=s1 answer_len=54 sources=0
+2026-03-11 11:12:07,393 | INFO | app | path=/v1/query method=POST status=200 dur_ms=4.1
+2026-03-11 11:12:07,535 | INFO | app | query_received question='Quando voce deve dizer que nao sabe?' session_id=s1
+2026-03-11 11:12:07,535 | INFO | app | query_answered session_id=s1 answer_len=48 sources=0
+2026-03-11 11:12:07,540 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5.3
+2026-03-11 11:12:07,655 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=automation-1
+2026-03-11 11:12:07,656 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 11:12:07,670 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=14.1
+2026-03-11 11:12:07,671 | INFO | app | query_answered session_id=automation-1 answer_len=90 sources=0
+2026-03-11 11:12:07,672 | INFO | app | path=/v1/query method=POST status=200 dur_ms=16.8
+2026-03-11 11:12:07,800 | INFO | app | query_received question='/email help' session_id=automation-2
+2026-03-11 11:12:07,800 | INFO | app | query_answered session_id=automation-2 answer_len=114 sources=0
+2026-03-11 11:12:07,801 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.8
+2026-03-11 14:11:47,675 | INFO | app | path=/v1/health method=GET status=200 dur_ms=34.1
+2026-03-11 14:11:47,742 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=39.7
+2026-03-11 14:11:47,820 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=s1
+2026-03-11 14:11:47,820 | INFO | app | query_answered session_id=s1 answer_len=32 sources=0
+2026-03-11 14:11:47,823 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5.2
+2026-03-11 14:11:47,843 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=s1
+2026-03-11 14:11:47,843 | INFO | app | query_answered session_id=s1 answer_len=21 sources=0
+2026-03-11 14:11:47,845 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.2
+2026-03-11 14:11:47,868 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=s1
+2026-03-11 14:11:47,870 | INFO | app | query_answered session_id=s1 answer_len=43 sources=0
+2026-03-11 14:11:47,870 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.0
+2026-03-11 14:11:47,887 | INFO | app | query_received question='Compare Accio e Alohomora.' session_id=s1
+2026-03-11 14:11:47,887 | INFO | app | query_answered session_id=s1 answer_len=54 sources=0
+2026-03-11 14:11:47,889 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.6
+2026-03-11 14:11:47,918 | INFO | app | query_received question='Quando voce deve dizer que nao sabe?' session_id=s1
+2026-03-11 14:11:47,918 | INFO | app | query_answered session_id=s1 answer_len=48 sources=0
+2026-03-11 14:11:47,920 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.7
+2026-03-11 14:11:47,940 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=automation-1
+2026-03-11 14:11:47,940 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 14:11:47,944 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=2.5
+2026-03-11 14:11:47,945 | INFO | app | query_answered session_id=automation-1 answer_len=90 sources=0
+2026-03-11 14:11:47,945 | INFO | app | path=/v1/query method=POST status=200 dur_ms=6.1
+2026-03-11 14:11:47,965 | INFO | app | query_received question='/email help' session_id=automation-2
+2026-03-11 14:11:47,967 | INFO | app | query_answered session_id=automation-2 answer_len=114 sources=0
+2026-03-11 14:11:47,967 | INFO | app | path=/v1/query method=POST status=200 dur_ms=4.7
+2026-03-11 14:11:47,993 | INFO | app | query_received question='teste erro' session_id=err-1
+2026-03-11 14:11:47,993 | INFO | app | path=/v1/query method=POST status=502 dur_ms=2.1
+2026-03-11 14:17:14,809 | INFO | app | path=/v1/health method=GET status=200 dur_ms=13.0
+2026-03-11 14:17:14,859 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=29.0
+2026-03-11 14:17:14,907 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=s1
+2026-03-11 14:17:14,907 | INFO | app | query_answered session_id=s1 answer_len=32 sources=0
+2026-03-11 14:17:14,909 | INFO | app | path=/v1/query method=POST status=200 dur_ms=4.8
+2026-03-11 14:17:14,922 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=s1
+2026-03-11 14:17:14,923 | INFO | app | query_answered session_id=s1 answer_len=21 sources=0
+2026-03-11 14:17:14,923 | INFO | app | path=/v1/query method=POST status=200 dur_ms=4.4
+2026-03-11 14:17:14,937 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=s1
+2026-03-11 14:17:14,939 | INFO | app | query_answered session_id=s1 answer_len=43 sources=0
+2026-03-11 14:17:14,939 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5.7
+2026-03-11 14:17:14,957 | INFO | app | query_received question='Compare Accio e Alohomora.' session_id=s1
+2026-03-11 14:17:14,957 | INFO | app | query_answered session_id=s1 answer_len=54 sources=0
+2026-03-11 14:17:14,958 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.8
+2026-03-11 14:17:14,966 | INFO | app | query_received question='Quando voce deve dizer que nao sabe?' session_id=s1
+2026-03-11 14:17:14,966 | INFO | app | query_answered session_id=s1 answer_len=48 sources=0
+2026-03-11 14:17:14,966 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.1
+2026-03-11 14:17:14,981 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=automation-1
+2026-03-11 14:17:14,983 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 14:17:14,987 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=5.1
+2026-03-11 14:17:14,987 | INFO | app | query_answered session_id=automation-1 answer_len=90 sources=0
+2026-03-11 14:17:14,987 | INFO | app | path=/v1/query method=POST status=200 dur_ms=7.6
+2026-03-11 14:17:15,020 | INFO | app | query_received question='/email help' session_id=automation-2
+2026-03-11 14:17:15,020 | INFO | app | query_answered session_id=automation-2 answer_len=114 sources=0
+2026-03-11 14:17:15,020 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.0
+2026-03-11 14:17:15,045 | INFO | app | query_received question='teste erro' session_id=err-1
+2026-03-11 14:17:15,047 | INFO | app | path=/v1/query method=POST status=502 dur_ms=1.9
+2026-03-11 14:23:46,637 | INFO | app | path=/v1/health method=GET status=200 dur_ms=8.7
+2026-03-11 14:23:46,679 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=23.1
+2026-03-11 14:23:46,777 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=s1
+2026-03-11 14:23:46,779 | INFO | app | query_answered session_id=s1 answer_len=32 sources=0
+2026-03-11 14:23:46,781 | INFO | app | path=/v1/query method=POST status=200 dur_ms=7.3
+2026-03-11 14:23:46,799 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=s1
+2026-03-11 14:23:46,800 | INFO | app | query_answered session_id=s1 answer_len=21 sources=0
+2026-03-11 14:23:46,800 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.7
+2026-03-11 14:23:46,816 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=s1
+2026-03-11 14:23:46,829 | INFO | app | query_answered session_id=s1 answer_len=43 sources=0
+2026-03-11 14:23:46,829 | INFO | app | path=/v1/query method=POST status=200 dur_ms=14.7
+2026-03-11 14:23:46,875 | INFO | app | query_received question='Compare Accio e Alohomora.' session_id=s1
+2026-03-11 14:23:46,878 | INFO | app | query_answered session_id=s1 answer_len=54 sources=0
+2026-03-11 14:23:46,878 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.1
+2026-03-11 14:23:46,911 | INFO | app | query_received question='Quando voce deve dizer que nao sabe?' session_id=s1
+2026-03-11 14:23:46,911 | INFO | app | query_answered session_id=s1 answer_len=48 sources=0
+2026-03-11 14:23:46,913 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.6
+2026-03-11 14:23:46,942 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=automation-1
+2026-03-11 14:23:46,944 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 14:23:46,954 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=9.8
+2026-03-11 14:23:46,955 | INFO | app | query_answered session_id=automation-1 answer_len=90 sources=0
+2026-03-11 14:23:46,955 | INFO | app | path=/v1/query method=POST status=200 dur_ms=13.7
+2026-03-11 14:23:46,991 | INFO | app | query_received question='/email help' session_id=automation-2
+2026-03-11 14:23:46,991 | INFO | app | query_answered session_id=automation-2 answer_len=114 sources=0
+2026-03-11 14:23:46,991 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.5
+2026-03-11 14:23:47,033 | INFO | app | query_received question='teste erro' session_id=err-1
+2026-03-11 14:23:47,035 | INFO | app | path=/v1/query method=POST status=502 dur_ms=1.6
+2026-03-11 14:33:04,844 | INFO | app | path=/docs method=GET status=200 dur_ms=2.7
+2026-03-11 14:33:06,177 | INFO | app | path=/openapi.json method=GET status=200 dur_ms=629.0
+2026-03-11 14:33:47,344 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=teste-1
+2026-03-11 14:34:03,775 | INFO | app | agent_execution_ok session_id=teste-1 dur_ms=16399.5
+2026-03-11 14:34:03,795 | INFO | app | query_answered session_id=teste-1 answer_len=839 sources=0
+2026-03-11 14:34:03,866 | INFO | app | path=/v1/query method=POST status=200 dur_ms=16534.1
+2026-03-11 14:40:02,962 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=memoria-1
+2026-03-11 14:40:13,992 | INFO | app | agent_execution_ok session_id=memoria-1 dur_ms=11002.6
+2026-03-11 14:40:14,024 | INFO | app | query_answered session_id=memoria-1 answer_len=879 sources=0
+2026-03-11 14:40:14,207 | INFO | app | path=/v1/query method=POST status=200 dur_ms=11242.1
+2026-03-11 14:40:35,328 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=memoria-1
+2026-03-11 14:40:38,011 | INFO | app | agent_execution_ok session_id=memoria-1 dur_ms=2680.8
+2026-03-11 14:40:38,013 | INFO | app | query_answered session_id=memoria-1 answer_len=93 sources=0
+2026-03-11 14:40:38,015 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2688.2
+2026-03-11 14:40:58,693 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=memoria-1
+2026-03-11 14:41:06,809 | INFO | app | agent_execution_ok session_id=memoria-1 dur_ms=8119.3
+2026-03-11 14:41:06,809 | INFO | app | query_answered session_id=memoria-1 answer_len=997 sources=0
+2026-03-11 14:41:06,823 | INFO | app | path=/v1/query method=POST status=200 dur_ms=8131.9
+2026-03-11 14:44:16,927 | INFO | app | query_received question='/email help' session_id=smtp-teste-1
+2026-03-11 14:44:16,936 | INFO | app | query_answered session_id=smtp-teste-1 answer_len=114 sources=0
+2026-03-11 14:44:16,944 | INFO | app | path=/v1/query method=POST status=200 dur_ms=21.7
+2026-03-11 14:45:02,167 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=smtp-teste-1
+2026-03-11 14:45:02,169 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 14:45:02,175 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=4.9
+2026-03-11 14:45:02,176 | INFO | app | query_answered session_id=smtp-teste-1 answer_len=90 sources=0
+2026-03-11 14:45:02,176 | INFO | app | path=/v1/query method=POST status=200 dur_ms=12.2
+2026-03-11 14:46:29,182 | INFO | app | path=/v1/health method=GET status=200 dur_ms=2.4
+2026-03-11 14:46:29,198 | INFO | app | path=/v1/echo method=POST status=200 dur_ms=2.9
+2026-03-11 14:46:29,212 | INFO | app | query_received question='Fale sobre a magia Accio.' session_id=s1
+2026-03-11 14:46:29,213 | INFO | app | query_answered session_id=s1 answer_len=32 sources=0
+2026-03-11 14:46:29,214 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.9
+2026-03-11 14:46:29,219 | INFO | app | query_received question='Qual e a incantacao dela?' session_id=s1
+2026-03-11 14:46:29,219 | INFO | app | query_answered session_id=s1 answer_len=21 sources=0
+2026-03-11 14:46:29,219 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2.1
+2026-03-11 14:46:29,232 | INFO | app | query_received question='E quais pontos fracos dessa magia?' session_id=s1
+2026-03-11 14:46:29,233 | INFO | app | query_answered session_id=s1 answer_len=43 sources=0
+2026-03-11 14:46:29,234 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.0
+2026-03-11 14:46:29,246 | INFO | app | query_received question='Compare Accio e Alohomora.' session_id=s1
+2026-03-11 14:46:29,246 | INFO | app | query_answered session_id=s1 answer_len=54 sources=0
+2026-03-11 14:46:29,247 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.8
+2026-03-11 14:46:29,254 | INFO | app | query_received question='Quando voce deve dizer que nao sabe?' session_id=s1
+2026-03-11 14:46:29,254 | INFO | app | query_answered session_id=s1 answer_len=48 sources=0
+2026-03-11 14:46:29,255 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.9
+2026-03-11 14:46:29,264 | INFO | app | query_received question='/email aluna@exemplo.com|Resumo|Entrega concluida' session_id=automation-1
+2026-03-11 14:46:29,265 | INFO | app | tool_call_start tool=smtp_email to=aluna@exemplo.com
+2026-03-11 14:46:29,266 | INFO | app | tool_call_done tool=smtp_email status=dry_run dur_ms=1.4
+2026-03-11 14:46:29,266 | INFO | app | query_answered session_id=automation-1 answer_len=90 sources=0
+2026-03-11 14:46:29,266 | INFO | app | path=/v1/query method=POST status=200 dur_ms=3.5
+2026-03-11 14:46:29,299 | INFO | app | query_received question='/email help' session_id=automation-2
+2026-03-11 14:46:29,300 | INFO | app | query_answered session_id=automation-2 answer_len=114 sources=0
+2026-03-11 14:46:29,300 | INFO | app | path=/v1/query method=POST status=200 dur_ms=1.8
+2026-03-11 14:46:29,313 | INFO | app | query_received question='teste erro' session_id=err-1
+2026-03-11 14:46:29,313 | INFO | app | path=/v1/query method=POST status=502 dur_ms=1.7
+2026-03-11 14:48:58,179 | INFO | app | query_received question='o que é lumus' session_id=1bb921f3-2768-437a-9127-06f4827ba6b7
+2026-03-11 14:49:04,234 | INFO | app | agent_execution_ok session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 dur_ms=6035.2
+2026-03-11 14:49:04,236 | INFO | app | query_answered session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 answer_len=449 sources=0
+2026-03-11 14:49:04,243 | INFO | app | path=/v1/query method=POST status=200 dur_ms=6093.3
+2026-03-11 14:49:49,910 | INFO | app | query_received question='o que faz o expecto patronum' session_id=1bb921f3-2768-437a-9127-06f4827ba6b7
+2026-03-11 14:49:52,563 | INFO | app | agent_execution_ok session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 dur_ms=2649.2
+2026-03-11 14:49:52,563 | INFO | app | query_answered session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 answer_len=148 sources=0
+2026-03-11 14:49:52,566 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2669.9
+2026-03-11 14:50:41,441 | INFO | app | query_received question='qual magia é utilizada para matar um bruxo' session_id=1bb921f3-2768-437a-9127-06f4827ba6b7
+2026-03-11 14:50:43,603 | INFO | app | agent_execution_ok session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 dur_ms=2161.1
+2026-03-11 14:50:43,606 | INFO | app | query_answered session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 answer_len=180 sources=0
+2026-03-11 14:50:43,608 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2168.5
+2026-03-11 14:51:09,091 | INFO | app | query_received question='qual magia paralisa um bruxo' session_id=1bb921f3-2768-437a-9127-06f4827ba6b7
+2026-03-11 14:51:11,612 | INFO | app | agent_execution_ok session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 dur_ms=2520.8
+2026-03-11 14:51:11,614 | INFO | app | query_answered session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 answer_len=169 sources=0
+2026-03-11 14:51:11,616 | INFO | app | path=/v1/query method=POST status=200 dur_ms=2526.7
+2026-03-11 14:51:26,625 | INFO | app | query_received question='Qual magia causa confusão mental ' session_id=1bb921f3-2768-437a-9127-06f4827ba6b7
+2026-03-11 14:51:33,033 | INFO | app | agent_execution_ok session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 dur_ms=6406.3
+2026-03-11 14:51:33,036 | INFO | app | query_answered session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 answer_len=731 sources=0
+2026-03-11 14:51:33,045 | INFO | app | path=/v1/query method=POST status=200 dur_ms=6423.2
+2026-03-11 14:52:15,646 | INFO | app | query_received question='Qual magias são usadas para tortura ?' session_id=1bb921f3-2768-437a-9127-06f4827ba6b7
+2026-03-11 14:52:21,265 | INFO | app | agent_execution_ok session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 dur_ms=5614.6
+2026-03-11 14:52:21,281 | INFO | app | query_answered session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 answer_len=635 sources=0
+2026-03-11 14:52:21,282 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5634.0
+2026-03-11 14:52:44,236 | INFO | app | query_received question='Quais magias são proibidas ?' session_id=1bb921f3-2768-437a-9127-06f4827ba6b7
+2026-03-11 14:52:49,555 | INFO | app | agent_execution_ok session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 dur_ms=5318.3
+2026-03-11 14:52:49,556 | INFO | app | query_answered session_id=1bb921f3-2768-437a-9127-06f4827ba6b7 answer_len=615 sources=0
+2026-03-11 14:52:49,557 | INFO | app | path=/v1/query method=POST status=200 dur_ms=5322.9
